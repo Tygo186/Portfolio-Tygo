@@ -1,0 +1,289 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #070B16;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Pagina */
+
+.pagina {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Navigatie */
+
+header {
+    background-color: #101528;
+    border: 1px solid #252944;
+    border-radius: 12px;
+    padding: 12px 20px;
+    margin-bottom: 25px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.home {
+    background-color: #353568;
+    padding: 8px 15px;
+    border-radius: 8px;
+}
+
+/* Knoppen */
+
+.knop {
+    background: linear-gradient(90deg, #5068E8, #884BD6);
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    font-size: 13px;
+}
+
+.knop-donker {
+    background-color: #151B30;
+    border: 1px solid #343C5D;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    font-size: 13px;
+}
+
+/* Introductie */
+
+.hero {
+    margin: 35px;
+}
+
+.portfolio {
+    display: inline-block;
+    background-color: #302748;
+    padding: 5px 15px;
+    border-radius: 7px;
+    font-size: 11px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 50px;
+}
+
+.kleur {
+    background: linear-gradient(90deg, #6689FF, #A05BE0);
+    background-clip: text;
+    color: transparent;
+}
+
+.hero h2 {
+    font-size: 21px;
+    font-weight: normal;
+    color: #C9D0E5;
+    margin-top: 8px;
+    margin-bottom: 18px;
+}
+
+.hero-knoppen {
+    display: flex;
+    gap: 10px;
+}
+
+/* Inhoud */
+
+.inhoud {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.vak {
+    background: linear-gradient(135deg, #151B30, #101528);
+    border: 1px solid #303957;
+    border-radius: 17px;
+    padding: 16px;
+}
+
+.vak h3 {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.vak p {
+    color: #AEB8D0;
+    font-size: 13px;
+}
+
+.vak strong {
+    color: #DCE3FF;
+}
+
+/* Breedte van de vakken */
+
+.over {
+    max-width: 560px;
+    max-height: 200px;
+}
+
+.kennis {
+    max-width: 460px;
+    max-height: 200px;
+}
+
+.projecten {
+    max-width: 400px;
+    max-height: 200px;
+}
+
+.contact {
+    max-width: 600px;
+    max-height: 200px;
+}
+
+/* Kleine knoppen */
+
+.vak-kop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.kleine-knop {
+    background-color: #252441;
+    border: 1px solid #45416E;
+    padding: 7px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    color: white;
+    font-size: 11px;
+}
+
+.tekst-knop {
+    color: #A99AFF;
+    font-size: 10px;
+    text-decoration: none;
+}
+
+.contact-knop {
+    display: block;
+    width: 120px;
+    text-align: center;
+    margin: 15px 0 0 auto;
+}
+
+/* Telefoon */
+
+@media screen and (max-width: 600px) {
+
+    .pagina {
+        padding: 10px;
+    }
+
+    header {
+        padding: 10px;
+        margin-bottom: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .start {
+        align-self: flex-end;
+    }
+
+    .nav-links {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        width: 100%;
+    }
+
+    .menu {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex: 1;
+        gap: 8px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .home {
+        padding: 8px 12px;
+    }
+
+    .hero {
+        margin: 20px 0;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .hero h2 {
+        font-size: 17px;
+    }
+
+    .hero-knoppen {
+        flex-direction: column;
+    }
+
+    .hero-knoppen a {
+        text-align: center;
+    }
+
+    .inhoud {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .vak {
+        width: 100%;
+    }
+
+    .vak h3 {
+        font-size: 16px;
+    }
+
+    .vak p {
+        font-size: 12px;
+    }
+
+}
