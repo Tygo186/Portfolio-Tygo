@@ -13,6 +13,7 @@ body {
 
 
 
+
 .pagina {
     max-width: 1100px;
     margin: 0 auto;
@@ -39,6 +40,16 @@ nav {
     display: flex;
     align-items: center;
     gap: 30px;
+    transition-duration: 0.3s;
+}
+.nav-links a {
+    transition-duration: 0.3s;
+}
+.nav-links a:hover {
+    transition-duration: 0.3s;
+    background: #884BD6;
+    border-radius: 8px;
+    padding: 8px 15px;
 }
 
 .menu {
@@ -47,16 +58,22 @@ nav {
     gap: 30px;
 }
 
+
 nav a {
     color: white;
     text-decoration: none;
     font-size: 13px;
 }
 
-.home {
+.blok-menu {
     background-color: #353568;
     padding: 8px 15px;
     border-radius: 8px;
+    transition-duration: 0.3s;
+}
+.blok-menu:hover {
+    transition-duration: 0.3s;
+    background: #884BD6;
 }
 
 
