@@ -134,7 +134,7 @@ nav a {
 /* Introductie */
 
 .hero {
-    margin: 35px;
+    margin: 35px 35px 20px 35px;
 }
 
 .portfolio {
@@ -175,6 +175,7 @@ h1 {
     gap: 15px;
     justify-content: space-between;
 }
+
 .inhoud2 {
     display: flex;
     flex-wrap: wrap;
@@ -277,9 +278,84 @@ h1 {
     margin: 15px 0 0 auto;
 }
 
+
+.kennis-breed {
+    width: 100%;
+    margin-top: 5px;
+}
+
+.over-mij3 {
+    flex: 1;
+    min-width: 300px;
+    margin-top: 10px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.tags span {
+    background-color: #252441;
+    border: 1px solid #45416E;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    color: white;
+}
+
+.leer-contact {
+    width: 100%;
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
 /* Telefoon */
 
 @media screen and (max-width: 600px) {
+
+    .leer-contact {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .hero-knoppen {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero-knoppen a {
+        text-align: center;
+    }
+
+
+
+    .inhoud,
+    .inhoud2 {
+        flex-direction: column;
+    }
+
+    .over-mij3,
+    .kennis-breed {
+        width: 100%;
+        min-width: 100%;
+        margin-top: 15px;
+    }
+
+    .tags {
+        gap: 8px;
+    }
+
+    .tags span {
+        font-size: 11px;
+        padding: 7px 12px;
+    }
 
     .pagina {
         padding: 10px;
@@ -361,6 +437,7 @@ h1 {
     .vak p {
         font-size: 12px;
     }
+
     .over-mij3 {
         max-width: 100%;
         margin-top: 20px;
