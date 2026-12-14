@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html lang="nl">
 
 <head>
@@ -9,72 +10,84 @@
 
 <body class="fade-in-page">
 
-
     <main class="pagina">
 
         <header>
             <nav>
-
-                <a href="index.html" class="knop start">Start →</a>
-
                 <div class="nav-links">
                     <a href="index.html">Home</a>
-
-                    <div class="menu">
-                        <a href="over-mij.html">Over mij</a>
-                        <a href="kennis.html">Kennis</a>
-                        <a href="leren.html">Leren</a>
-                        <a href="contact.html" class="blok-menu">Contact</a>
-                    </div>
+                    <a href="over-mij.html">Over mij</a>
+                    <a href="kennis.html">Kennis</a>
+                    <a href="leren.html">Leren</a>
+                    <a href="contact.html" class="blok-menu">Contact</a>
                 </div>
 
+                <a href="index.html" class="knop start">Start →</a>
             </nav>
         </header>
 
         <section class="hero">
-
-            <span class="portfolio">Portfolio</span>
+            <span class="portfolio">Contact</span>
 
             <h1>Neem <span class="kleur">contact op</span></h1>
-            <h2>Software Developer Student</h2>
-
+            <h2>Een vraag of samenwerken? Stuur gerust een bericht.</h2>
         </section>
 
-        <section class="inhoud">
+        <section class="contact-inhoud">
 
-            <div class="vak contact">
-
-                <div class="vak-kop">
-                    <h3>Contacteer mij</h3>
-                </div>
+            <div class="vak contact-formulier">
+                <h3>Stuur een bericht</h3>
 
                 <p>
-                    Heb je een vraag over mijn werk of wil je contact opnemen? Stuur gerust een bericht. </p>
+                    Heb je een vraag over mijn werk of wil je contact opnemen?
+                    Stuur gerust een bericht.
+                </p>
 
                 <form>
+                    <label for="naam">Naam</label>
+                    <input type="text" id="naam" name="naam" placeholder="Jouw naam" required>
 
-                    <label for="naam">Naam:</label>
-                    <input class="knop-donker" type="text" id="naam" name="naam" required>
+                    <label for="email">E-mailadres</label>
+                    <input type="email" id="email" name="email" placeholder="jouw@emailadres.nl" required>
 
-                    <label for="email">E-mail:</label>
-                    <input class="knop-donker" type="email" id="email" name="email" required>
+                    <label for="bericht">Bericht</label>
+                    <textarea id="bericht" name="bericht" placeholder="Schrijf hier je bericht..." required></textarea>
 
-                    <label for="bericht">Bericht:</label>
-                    <textarea class="knop-donker" id="bericht" name="bericht" required></textarea>
-
-                    <button class="knop" type="submit">Verstuur</button>
-
+                    <button class="knop" type="submit">
+                        Verstuur bericht →
+                    </button>
                 </form>
+            </div>
+
+            <div class="contact-rechts">
+
+                <div class="vak">
+                    <h3>Contactgegevens</h3>
+
+                    <p>E-mail</p>
+                    <strong>1225363@student.roc-nijmegen.nl</strong>
+
+                    <p>Locatie</p>
+                    <strong>Nijmegen, Nederland</strong>
+
+                    <p>Opleiding</p>
+                    <strong>Software Developer - ROC Nijmegen</strong>
+                </div>
+
+                <div class="vak">
+                    <h3>Open voor</h3>
+
+                    <p>
+                        Ik sta open voor nieuwe ervaringen,
+                        feedback en samenwerkingen.
+                    </p>
+                </div>
 
             </div>
 
         </section>
 
 
-
-
-
-        <div class="glow"></div>
     </main>
 
     <script src="script.js"></script>

@@ -56,7 +56,7 @@ header {
     border: 1px solid #252944;
     border-radius: 12px;
     padding: 12px 20px;
-    margin-bottom: 25px;
+    margin-bottom: 15px;
 }
 
 nav {
@@ -134,7 +134,7 @@ nav a {
 /* Introductie */
 
 .hero {
-    margin: 35px 35px 20px 35px;
+    margin: 15px 35px 15px 35px;
 }
 
 .portfolio {
@@ -314,11 +314,61 @@ h1 {
     align-items: center;
 }
 
+.contact-inhoud {
+    display: flex;
+    gap: 15px;
+    margin-top: -15px;
+}
+
+.contact-formulier {
+    width: 60%;
+    max-width: none;
+    max-height: none;
+}
+
+.contact-rechts {
+    width: 40%;
+}
+
+.contact-rechts .vak {
+    margin-bottom: 15px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-top: 1px;
+}
+
+input, textarea {
+    background: #0d1222;
+    color: white;
+    border: 1px solid #343C5D;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+textarea {
+    height: 110px;
+}
+
+form button {
+   max-width: 180px;
+}
 
 
 /* Telefoon */
 
 @media screen and (max-width: 600px) {
+
+    .contact-inhoud {
+        flex-direction: column;
+    }
+
+    .contact-formulier, .contact-rechts {
+        width: 100%;
+    }
 
     .leer-contact {
         flex-direction: column;
