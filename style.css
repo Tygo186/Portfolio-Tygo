@@ -11,6 +11,7 @@ body {
 }
 
 
+
 /* Default: elementen beginnen transparant */
 .fade-in-page {
     opacity: 0;
@@ -29,7 +30,7 @@ body {
     animation: fadeIn 1s ease-in-out forwards;
 }
 
-/* .glow {
+.glow {
     position: fixed;
     width: 30px;
     height: 30px;
@@ -38,7 +39,7 @@ body {
     box-shadow: 0 0 20px cyan;
     pointer-events: none;
     transform: translate(-50%, -50%);
-} */
+}
 
 
 
@@ -341,7 +342,8 @@ form {
     margin-top: 1px;
 }
 
-input, textarea {
+input,
+textarea {
     background: #0d1222;
     color: white;
     border: 1px solid #343C5D;
@@ -354,7 +356,7 @@ textarea {
 }
 
 form button {
-   max-width: 180px;
+    max-width: 180px;
 }
 
 
@@ -366,7 +368,8 @@ form button {
         flex-direction: column;
     }
 
-    .contact-formulier, .contact-rechts {
+    .contact-formulier,
+    .contact-rechts {
         width: 100%;
     }
 
@@ -493,4 +496,104 @@ form button {
         margin-top: 20px;
     }
 
+}
+
+
+/* Light mode */
+
+.light-mode {
+    background-color: #f5f7ff;
+    color: #151a32;
+
+    /* Navigatie */
+    header {
+        background-color: white;
+        border: 1px solid #d6dcf5;
+    }
+
+    nav a {
+        color: #151a32;
+    }
+
+    .blok-menu {
+        background-color: #e8e6ff;
+        border: 1px solid #d6dcf5;
+        color: #151a32;
+    }
+
+    .nav-links a:hover {
+        background-color: #e8e6ff;
+        color: #5037a0;
+    }
+
+    .blok-menu:hover {
+        background-color: #d6d0ff;
+    }
+
+    /* Knoppen */
+    .knop {
+        background: linear-gradient(#5068e8, #884bd6);
+        color: white;
+    }
+
+    .knop-donker {
+        background-color: #e8e6ff;
+        border: 1px solid #d6dcf5;
+        color: #151a32;
+    }
+
+    .kleine-knop {
+        background-color: #e8e6ff;
+        border: 1px solid #d6dcf5;
+        color: #151a32;
+    }
+
+    .tekst-knop {
+        color: #5037a0;
+    }
+
+    /* Introductie */
+    .kleur {
+        color: #6689ff;
+    }
+
+    .hero h2 {
+        color: #47536b;
+    }
+
+    .portfolio {
+        background-color: #e8e6ff;
+        color: #5037a0;
+    }
+
+    /* Vakken */
+    .vak {
+        background-color: white;
+        border: 1px solid #d6dcf5;
+        color: #151a32;
+        box-shadow: 0 5px 20px rgba(80, 104, 232, 0.08);
+    }
+
+    .vak p {
+        color: #47536b;
+    }
+
+    .vak strong {
+        color: #5068e8;
+    }
+
+    /* Kennis */
+    .tags span {
+        background-color: #e8e6ff;
+        border: 1px solid #d6dcf5;
+        color: #151a32;
+    }
+
+    /* Contactformulier */
+    input,
+    textarea {
+        background-color: white;
+        color: #151a32;
+        border: 1px solid #d6dcf5;
+    }
 }
