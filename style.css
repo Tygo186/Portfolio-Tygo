@@ -499,7 +499,7 @@ form button {
 }
 
 
-/* Light mode */
+/* Light mode */    
 
 .light-mode {
     background-color: #f5f7ff;
@@ -552,7 +552,6 @@ form button {
         color: #5037a0;
     }
 
-    /* Introductie */
     .kleur {
         color: #6689ff;
     }
@@ -589,7 +588,6 @@ form button {
         color: #151a32;
     }
 
-    /* Contactformulier */
     input,
     textarea {
         background-color: white;
